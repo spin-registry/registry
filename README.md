@@ -1,0 +1,1 @@
+# spin official registry
