@@ -1,6 +1,11 @@
 # Spin official registry
 
-Official template registry for [spin](https://spincli.pages.dev). Add it with:
+This is the official templates registry for [spin](https://spincli.pages.dev).
+
+> [!NOTE]
+> it is bootstrapped in spin
+
+but if its not there? just add it with:
 
 ```sh
 spin registry add official https://github.com/spin-templates/registry
