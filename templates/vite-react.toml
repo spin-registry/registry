@@ -1,0 +1,8 @@
+id = "vite-react"
+name = "Vite React"
+description = "Vite + React starter with HMR, Oxlint/ESLint, and TypeScript support"
+source = "https://github.com/spin-templates/vite-react"
+authors = ["Samouly", "Spin Team"]
+tags = ["vite", "react", "web", "javascript", "typescript"]
+type = "web"
+language = "JS/TS"

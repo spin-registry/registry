@@ -1,7 +1,8 @@
 id = "vite-lit"
 name = "Vite lit"
-description = "Template for Vite + Lit projects with HMR and TypeScript support"
+description = "Vite + Lit starter with HMR and TypeScript support"
 source = "https://github.com/spin-templates/vite-lit"
-tags = ["vite", "lit", "javascript", "typescript"]
+authors = ["Samouly", "Spin Team"]
+tags = ["vite", "lit", "web", "javascript", "typescript"]
 type = "web"
 language = "JS/TS"

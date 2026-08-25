@@ -1,0 +1,8 @@
+id = "vite-svelte"
+name = "Vite Svelte"
+description = "Vite + Svelte starter with HMR and TypeScript support"
+source = "https://github.com/spin-templates/vite-svelte"
+authors = ["Samouly", "Spin Team"]
+tags = ["vite", "svelte", "web", "javascript", "typescript"]
+type = "web"
+language = "JS/TS"

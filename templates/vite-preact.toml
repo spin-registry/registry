@@ -1,0 +1,8 @@
+id = "vite-preact"
+name = "Vite Preact"
+description = "Vite + Preact starter with HMR and TypeScript support"
+source = "https://github.com/spin-templates/vite-preact"
+authors = ["Samouly", "Spin Team"]
+tags = ["vite", "preact", "web", "javascript", "typescript"]
+type = "web"
+language = "JS/TS"

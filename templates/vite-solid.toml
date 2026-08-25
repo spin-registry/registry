@@ -1,0 +1,8 @@
+id = "vite-solid"
+name = "Vite Solid"
+description = "Vite + Lit starter with HMR and TypeScript support"
+source = "https://github.com/spin-templates/vite-solid"
+authors = ["Samouly", "Spin Team"]
+tags = ["vite", "solid", "web", "javascript", "typescript"]
+type = "web"
+language = "JS/TS"
